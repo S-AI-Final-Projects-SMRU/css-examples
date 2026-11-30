@@ -1,0 +1,188 @@
+{
+  "task": "R56-T001",
+  "page": "/learn/sizing/vw-vh.html",
+  "mutation": "hide-focus",
+  "startedAt": "2026-11-30T15:39:07.477Z",
+  "inputs": {
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "keys": [
+      "Tab",
+      "Shift+Tab",
+      "ControlOrMeta+A",
+      "Backspace",
+      "Enter",
+      "Space"
+    ],
+    "typedCss": [
+      ".box { ... width: 50vw ... }",
+      ".box { ... width: 30vw ... }"
+    ],
+    "typedHtml": "<div class=\"box\">B</div>"
+  },
+  "tools": {
+    "node": "v22.23.5",
+    "playwright": "1.63.0",
+    "chromium": "158.0.8127.36",
+    "platform": "linux x64"
+  },
+  "summary": {
+    "total": 25,
+    "passed": 19,
+    "failed": 6
+  },
+  "checks": [
+    {
+      "name": "baseline .box width is 20vw (256px)",
+      "expected": 256,
+      "actual": 256,
+      "pass": true
+    },
+    {
+      "name": "no element uses a positive tabindex",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "Tab reaches textarea.playable-css",
+      "expected": "textarea.playable-css",
+      "actual": "textarea.playable-css",
+      "pass": true
+    },
+    {
+      "name": "textarea.playable-css shows a visible focus indicator",
+      "expected": true,
+      "actual": false,
+      "pass": false
+    },
+    {
+      "name": "textarea.playable-css looks different when focused (pixel diff)",
+      "expected": true,
+      "actual": false,
+      "pass": false
+    },
+    {
+      "name": "Tab reaches textarea.playable-html",
+      "expected": "textarea.playable-html",
+      "actual": "textarea.playable-html",
+      "pass": true
+    },
+    {
+      "name": "textarea.playable-html shows a visible focus indicator",
+      "expected": true,
+      "actual": false,
+      "pass": false
+    },
+    {
+      "name": "textarea.playable-html looks different when focused (pixel diff)",
+      "expected": true,
+      "actual": false,
+      "pass": false
+    },
+    {
+      "name": "Tab reaches #reset",
+      "expected": "#reset",
+      "actual": "#reset",
+      "pass": true
+    },
+    {
+      "name": "#reset shows a visible focus indicator",
+      "expected": true,
+      "actual": false,
+      "pass": false
+    },
+    {
+      "name": "#reset looks different when focused (pixel diff)",
+      "expected": true,
+      "actual": false,
+      "pass": false
+    },
+    {
+      "name": "Shift+Tab returns to the CSS textarea",
+      "expected": "textarea.playable-css",
+      "actual": "textarea.playable-css",
+      "pass": true
+    },
+    {
+      "name": "typing CSS updates the preview (.box width 50vw = 640px)",
+      "expected": 640,
+      "actual": 640,
+      "pass": true
+    },
+    {
+      "name": "Tab moves from CSS to HTML textarea",
+      "expected": "textarea.playable-html",
+      "actual": "textarea.playable-html",
+      "pass": true
+    },
+    {
+      "name": "typing HTML updates the preview text",
+      "expected": "B",
+      "actual": "B",
+      "pass": true
+    },
+    {
+      "name": "Tab moves from HTML textarea to Reset",
+      "expected": "#reset",
+      "actual": "#reset",
+      "pass": true
+    },
+    {
+      "name": "Enter on Reset restores the CSS",
+      "expected": ".box {\n  border: 5px solid darkblue;\n  width: 20vw;\n  height: 20vh;\n  font-size: 10vh;\n}",
+      "actual": ".box {\n  border: 5px solid darkblue;\n  width: 20vw;\n  height: 20vh;\n  font-size: 10vh;\n}",
+      "pass": true
+    },
+    {
+      "name": "Enter on Reset restores the HTML",
+      "expected": "<div class=\"box\">\n  A\n</div>",
+      "actual": "<div class=\"box\">\n  A\n</div>",
+      "pass": true
+    },
+    {
+      "name": "Enter on Reset restores .box width (256px)",
+      "expected": 256,
+      "actual": 256,
+      "pass": true
+    },
+    {
+      "name": "Enter on Reset restores .box text",
+      "expected": "A",
+      "actual": "A",
+      "pass": true
+    },
+    {
+      "name": "focus stays on Reset after Enter",
+      "expected": "#reset",
+      "actual": "#reset",
+      "pass": true
+    },
+    {
+      "name": "second CSS edit applies (.box width 30vw = 384px)",
+      "expected": 384,
+      "actual": 384,
+      "pass": true
+    },
+    {
+      "name": "Space on Reset restores the CSS",
+      "expected": ".box {\n  border: 5px solid darkblue;\n  width: 20vw;\n  height: 20vh;\n  font-size: 10vh;\n}",
+      "actual": ".box {\n  border: 5px solid darkblue;\n  width: 20vw;\n  height: 20vh;\n  font-size: 10vh;\n}",
+      "pass": true
+    },
+    {
+      "name": "Space on Reset restores .box width (256px)",
+      "expected": 256,
+      "actual": 256,
+      "pass": true
+    },
+    {
+      "name": "no unexpected page errors",
+      "expected": "[]",
+      "actual": "[]",
+      "pass": true
+    }
+  ]
+}
