@@ -21,7 +21,9 @@ body {
 
 .code {
   border-left: 6px solid #558abb;
-  background: url("https://developer.cdn.mozilla.net/media/redesign/img/blueprint-dark.png");
+  /* Fallback colour keeps the code panel visible and readable when the image fails to load. */
+  background: #f4f7f8
+    url("https://developer.cdn.mozilla.net/media/redesign/img/blueprint-dark.png");
   padding: 12px;
 }
 
