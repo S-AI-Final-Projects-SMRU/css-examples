@@ -1,0 +1,38 @@
+PASS  [failed] list shows all 30 items
+PASS  [failed] picker starts on "cyclic"
+PASS  [failed] code box shows the cyclic example
+PASS  [failed] code box is visible
+FAIL  [failed] code box has its own fallback background colour
+      expected: "opaque colour"
+      actual:   "rgba(0, 0, 0, 0)"
+FAIL  [failed] code text vs fallback colour contrast >= 4.5:1
+      expected: ">= 4.5"
+      actual:   0
+PASS  [failed] heading font list ends with a generic family
+PASS  [failed] background image was requested once
+PASS  [failed] no other external requests
+PASS  [failed] choosing "fixed" switches the list style
+PASS  [failed] choosing "fixed" shows the fixed example
+PASS  [failed] choosing "cyclic" again restores the first example
+PASS  [failed] no unexpected page or console errors
+PASS  [restored] list shows all 30 items
+PASS  [restored] picker starts on "cyclic"
+PASS  [restored] code box shows the cyclic example
+PASS  [restored] code box is visible
+FAIL  [restored] code box has its own fallback background colour
+      expected: "opaque colour"
+      actual:   "rgba(0, 0, 0, 0)"
+FAIL  [restored] code text vs fallback colour contrast >= 4.5:1
+      expected: ">= 4.5"
+      actual:   0
+PASS  [restored] heading font list ends with a generic family
+PASS  [restored] background image was requested once
+PASS  [restored] no other external requests
+PASS  [restored] choosing "fixed" switches the list style
+PASS  [restored] choosing "fixed" shows the fixed example
+PASS  [restored] choosing "cyclic" again restores the first example
+PASS  [restored] no unexpected page or console errors
+PASS  [restored] background image paints (code box differs from the failed state)
+
+23/27 checks passed
+EXIT CODE: 1

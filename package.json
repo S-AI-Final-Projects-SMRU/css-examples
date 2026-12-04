@@ -1,0 +1,11 @@
+{
+  "name": "css-examples",
+  "private": true,
+  "description": "Course regression checks for MDN CSS examples (S-AI-Final-Projects-SMRU).",
+  "scripts": {
+    "test:r56-t001": "node tests/course/r56-t001.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.63.0"
+  }
+}
