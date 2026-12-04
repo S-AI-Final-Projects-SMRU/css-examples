@@ -1,0 +1,41 @@
+NOTE  mutation 'hide-focus' applied (test is expected to FAIL)
+PASS  baseline .box width is 20vw (256px)
+PASS  no element uses a positive tabindex
+PASS  Tab reaches textarea.playable-css
+FAIL  textarea.playable-css shows a visible focus indicator
+      expected: true
+      actual:   false
+FAIL  textarea.playable-css looks different when focused (pixel diff)
+      expected: true
+      actual:   false
+PASS  Tab reaches textarea.playable-html
+FAIL  textarea.playable-html shows a visible focus indicator
+      expected: true
+      actual:   false
+FAIL  textarea.playable-html looks different when focused (pixel diff)
+      expected: true
+      actual:   false
+PASS  Tab reaches #reset
+FAIL  #reset shows a visible focus indicator
+      expected: true
+      actual:   false
+FAIL  #reset looks different when focused (pixel diff)
+      expected: true
+      actual:   false
+PASS  Shift+Tab returns to the CSS textarea
+PASS  typing CSS updates the preview (.box width 50vw = 640px)
+PASS  Tab moves from CSS to HTML textarea
+PASS  typing HTML updates the preview text
+PASS  Tab moves from HTML textarea to Reset
+PASS  Enter on Reset restores the CSS
+PASS  Enter on Reset restores the HTML
+PASS  Enter on Reset restores .box width (256px)
+PASS  Enter on Reset restores .box text
+PASS  focus stays on Reset after Enter
+PASS  second CSS edit applies (.box width 30vw = 384px)
+PASS  Space on Reset restores the CSS
+PASS  Space on Reset restores .box width (256px)
+PASS  no unexpected page errors
+
+19/25 checks passed
+EXIT CODE: 1
