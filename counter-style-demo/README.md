@@ -35,3 +35,25 @@ itself, once with a 404 ("failed") and once with a local PNG
 
 In the "restored" case it also checks that the image really paints. The check exits with
 code `0` when everything passes and `1` when any check fails.
+
+### Deterministic run of every style (R56-T005)
+
+```sh
+node tests/course/r56-t005.mjs
+```
+
+This check runs `js/script.js` through all 61 styles in the picker, in two fresh Chromium
+contexts, and requires both to produce exactly the same DOM state (compared by SHA-256).
+Everything that could change between runs or machines is locked:
+
+- **network:** only the local server is used; the background image request is answered with
+  `tests/course/fixtures/r56-t005-blueprint.png`, and any other external request fails the check;
+- **clock and randomness:** `Date` is frozen at 2026-01-01T00:00:00Z and `Math.random` is seeded
+  (the check also confirms the page calls neither);
+- **browser:** viewport 1280×800, device scale 1, locale `en-US`, timezone `UTC`, light colour
+  scheme, reduced motion, service workers blocked.
+
+For every style it also checks the list class (`demo-<style>`), the computed
+`list-style-type`, the code sample and the 30 list items, and that a reload starts again
+from `cyclic`. Run it with `R56_T005_MUTATION=live-network` to confirm that it fails when the
+image request is allowed to reach the real internet.
