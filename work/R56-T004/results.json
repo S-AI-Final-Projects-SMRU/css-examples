@@ -1,0 +1,310 @@
+{
+  "task": "R56-T004",
+  "page": "/editable-samples/pages/font/index.html",
+  "mutation": null,
+  "startedAt": "2026-12-04T20:01:37.730Z",
+  "inputs": {
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "initializations": [
+      "page.goto",
+      "page.reload"
+    ],
+    "rounds": 2,
+    "typed": "color: blue;",
+    "expectedUpdatesPerReset": 2
+  },
+  "tools": {
+    "node": "v22.23.5",
+    "playwright": "1.63.0",
+    "chromium": "158.0.8127.36",
+    "platform": "linux x64"
+  },
+  "record": {
+    "load1": {
+      "editors": 1,
+      "textareaHidden": true,
+      "editorValue": "font: italic 1.5em cursive;\n\n",
+      "elementCss": "font: italic 1.5em cursive;",
+      "resetHidden": true,
+      "domNodes": 67,
+      "liveIntervals": 1,
+      "maxLiveIntervals": 1
+    },
+    "round1": {
+      "typingUpdates": 12,
+      "resetUpdates": 2,
+      "after": {
+        "editors": 1,
+        "textareaHidden": true,
+        "editorValue": "font: italic 1.5em cursive;\n\n",
+        "elementCss": "font: italic 1.5em cursive;",
+        "resetHidden": true,
+        "domNodes": 67,
+        "liveIntervals": 0,
+        "maxLiveIntervals": 1
+      }
+    },
+    "round2": {
+      "typingUpdates": 12,
+      "resetUpdates": 2,
+      "after": {
+        "editors": 1,
+        "textareaHidden": true,
+        "editorValue": "font: italic 1.5em cursive;\n\n",
+        "elementCss": "font: italic 1.5em cursive;",
+        "resetHidden": true,
+        "domNodes": 67,
+        "liveIntervals": 0,
+        "maxLiveIntervals": 1
+      }
+    },
+    "load2": {
+      "editors": 1,
+      "textareaHidden": true,
+      "editorValue": "font: italic 1.5em cursive;\n\n",
+      "elementCss": "font: italic 1.5em cursive;",
+      "resetHidden": true,
+      "domNodes": 67,
+      "liveIntervals": 1,
+      "maxLiveIntervals": 1
+    }
+  },
+  "summary": {
+    "total": 38,
+    "passed": 38,
+    "failed": 0
+  },
+  "checks": [
+    {
+      "name": "[load 1] exactly one CodeMirror editor",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "name": "[load 1] original textarea is hidden behind the editor",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "[load 1] editor holds the starting CSS",
+      "expected": "font: italic 1.5em cursive;\n\n",
+      "actual": "font: italic 1.5em cursive;\n\n",
+      "pass": true
+    },
+    {
+      "name": "[load 1] starting CSS is applied once to the example text",
+      "expected": "font: italic 1.5em cursive;",
+      "actual": "font: italic 1.5em cursive;",
+      "pass": true
+    },
+    {
+      "name": "[load 1] Reset is hidden before any edit",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "[load 1] at most one interval timer running (cursor blink)",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "[round 1] each typed character updates the example once (12)",
+      "expected": 12,
+      "actual": 12,
+      "pass": true
+    },
+    {
+      "name": "[round 1] example text gets the new CSS exactly once",
+      "expected": "font: italic 1.5em cursive; color: blue;",
+      "actual": "font: italic 1.5em cursive; color: blue;",
+      "pass": true
+    },
+    {
+      "name": "[round 1] Reset appears after editing",
+      "expected": false,
+      "actual": false,
+      "pass": true
+    },
+    {
+      "name": "[round 1] still one editor while editing",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "name": "[round 1] one Reset click gives 2 updates, no more",
+      "expected": 2,
+      "actual": 2,
+      "pass": true
+    },
+    {
+      "name": "[round 1] Reset restores the editor",
+      "expected": "font: italic 1.5em cursive;\n\n",
+      "actual": "font: italic 1.5em cursive;\n\n",
+      "pass": true
+    },
+    {
+      "name": "[round 1] Reset restores the example CSS",
+      "expected": "font: italic 1.5em cursive;",
+      "actual": "font: italic 1.5em cursive;",
+      "pass": true
+    },
+    {
+      "name": "[round 1] Reset hides itself again",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "[round 1] still exactly one editor",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "name": "[round 1] no leftover DOM nodes (67)",
+      "expected": 67,
+      "actual": 67,
+      "pass": true
+    },
+    {
+      "name": "[round 1] interval timers never piled up (max 1)",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "[round 2] each typed character updates the example once (12)",
+      "expected": 12,
+      "actual": 12,
+      "pass": true
+    },
+    {
+      "name": "[round 2] example text gets the new CSS exactly once",
+      "expected": "font: italic 1.5em cursive; color: blue;",
+      "actual": "font: italic 1.5em cursive; color: blue;",
+      "pass": true
+    },
+    {
+      "name": "[round 2] Reset appears after editing",
+      "expected": false,
+      "actual": false,
+      "pass": true
+    },
+    {
+      "name": "[round 2] still one editor while editing",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "name": "[round 2] one Reset click gives 2 updates, no more",
+      "expected": 2,
+      "actual": 2,
+      "pass": true
+    },
+    {
+      "name": "[round 2] Reset restores the editor",
+      "expected": "font: italic 1.5em cursive;\n\n",
+      "actual": "font: italic 1.5em cursive;\n\n",
+      "pass": true
+    },
+    {
+      "name": "[round 2] Reset restores the example CSS",
+      "expected": "font: italic 1.5em cursive;",
+      "actual": "font: italic 1.5em cursive;",
+      "pass": true
+    },
+    {
+      "name": "[round 2] Reset hides itself again",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "[round 2] still exactly one editor",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "name": "[round 2] no leftover DOM nodes (67)",
+      "expected": 67,
+      "actual": 67,
+      "pass": true
+    },
+    {
+      "name": "[round 2] interval timers never piled up (max 1)",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "[rounds] Reset gives the same number of updates both times",
+      "expected": 2,
+      "actual": 2,
+      "pass": true
+    },
+    {
+      "name": "[cleanup] test wrapper removed, page's own applyCode restored",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "[load 2] exactly one CodeMirror editor",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "name": "[load 2] original textarea is hidden behind the editor",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "[load 2] editor holds the starting CSS",
+      "expected": "font: italic 1.5em cursive;\n\n",
+      "actual": "font: italic 1.5em cursive;\n\n",
+      "pass": true
+    },
+    {
+      "name": "[load 2] starting CSS is applied once to the example text",
+      "expected": "font: italic 1.5em cursive;",
+      "actual": "font: italic 1.5em cursive;",
+      "pass": true
+    },
+    {
+      "name": "[load 2] Reset is hidden before any edit",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "[load 2] at most one interval timer running (cursor blink)",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "[load 2] same number of DOM nodes as the first load (67)",
+      "expected": 67,
+      "actual": 67,
+      "pass": true
+    },
+    {
+      "name": "[page] no unexpected page errors",
+      "expected": "[]",
+      "actual": "[]",
+      "pass": true
+    }
+  ]
+}

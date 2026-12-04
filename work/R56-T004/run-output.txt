@@ -1,0 +1,41 @@
+PASS  [load 1] exactly one CodeMirror editor
+PASS  [load 1] original textarea is hidden behind the editor
+PASS  [load 1] editor holds the starting CSS
+PASS  [load 1] starting CSS is applied once to the example text
+PASS  [load 1] Reset is hidden before any edit
+PASS  [load 1] at most one interval timer running (cursor blink)
+PASS  [round 1] each typed character updates the example once (12)
+PASS  [round 1] example text gets the new CSS exactly once
+PASS  [round 1] Reset appears after editing
+PASS  [round 1] still one editor while editing
+PASS  [round 1] one Reset click gives 2 updates, no more
+PASS  [round 1] Reset restores the editor
+PASS  [round 1] Reset restores the example CSS
+PASS  [round 1] Reset hides itself again
+PASS  [round 1] still exactly one editor
+PASS  [round 1] no leftover DOM nodes (67)
+PASS  [round 1] interval timers never piled up (max 1)
+PASS  [round 2] each typed character updates the example once (12)
+PASS  [round 2] example text gets the new CSS exactly once
+PASS  [round 2] Reset appears after editing
+PASS  [round 2] still one editor while editing
+PASS  [round 2] one Reset click gives 2 updates, no more
+PASS  [round 2] Reset restores the editor
+PASS  [round 2] Reset restores the example CSS
+PASS  [round 2] Reset hides itself again
+PASS  [round 2] still exactly one editor
+PASS  [round 2] no leftover DOM nodes (67)
+PASS  [round 2] interval timers never piled up (max 1)
+PASS  [rounds] Reset gives the same number of updates both times
+PASS  [cleanup] test wrapper removed, page's own applyCode restored
+PASS  [load 2] exactly one CodeMirror editor
+PASS  [load 2] original textarea is hidden behind the editor
+PASS  [load 2] editor holds the starting CSS
+PASS  [load 2] starting CSS is applied once to the example text
+PASS  [load 2] Reset is hidden before any edit
+PASS  [load 2] at most one interval timer running (cursor blink)
+PASS  [load 2] same number of DOM nodes as the first load (67)
+PASS  [page] no unexpected page errors
+
+38/38 checks passed
+EXIT CODE: 0
