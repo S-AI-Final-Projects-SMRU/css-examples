@@ -1,0 +1,43 @@
+FAIL  360px: page has no horizontal scroll (scrollWidth <= 360)
+      expected: true
+      actual:   false
+PASS  360px: section.preview is fully inside the viewport (left >= 0, right <= 360)
+PASS  360px: h4 is fully inside the viewport (left >= 0, right <= 360)
+PASS  360px: textarea.playable-css is fully inside the viewport (left >= 0, right <= 360)
+PASS  360px: textarea.playable-html is fully inside the viewport (left >= 0, right <= 360)
+PASS  360px: #reset is fully inside the viewport (left >= 0, right <= 360)
+PASS  360px: preview heading stays inside the preview box
+FAIL  360px: heading text wraps inside its box (no text sticking out)
+      expected: true
+      actual:   false
+PASS  360px: textarea.playable-css has no hidden horizontal content
+PASS  360px: textarea.playable-css stays scrollable (overflow-y auto)
+PASS  360px: textarea.playable-html has no hidden horizontal content
+PASS  360px: textarea.playable-html stays scrollable (overflow-y auto)
+PASS  360px: Reset button is visible and clickable
+PASS  360px: content order is preview, heading, CSS, HTML, Reset
+PASS  360px: heading is underlined (site layer wins)
+PASS  360px: heading is green (site layer wins)
+PASS  360px: no unexpected page errors
+PASS  1280px: page has no horizontal scroll (scrollWidth <= 1280)
+PASS  1280px: section.preview is fully inside the viewport (left >= 0, right <= 1280)
+PASS  1280px: h4 is fully inside the viewport (left >= 0, right <= 1280)
+PASS  1280px: textarea.playable-css is fully inside the viewport (left >= 0, right <= 1280)
+PASS  1280px: textarea.playable-html is fully inside the viewport (left >= 0, right <= 1280)
+PASS  1280px: #reset is fully inside the viewport (left >= 0, right <= 1280)
+PASS  1280px: preview heading stays inside the preview box
+PASS  1280px: heading text wraps inside its box (no text sticking out)
+PASS  1280px: textarea.playable-css has no hidden horizontal content
+PASS  1280px: textarea.playable-css stays scrollable (overflow-y auto)
+PASS  1280px: textarea.playable-html has no hidden horizontal content
+PASS  1280px: textarea.playable-html stays scrollable (overflow-y auto)
+PASS  1280px: Reset button is visible and clickable
+PASS  1280px: content order is preview, heading, CSS, HTML, Reset
+PASS  1280px: heading is underlined (site layer wins)
+PASS  1280px: heading is green (site layer wins)
+PASS  1280px: no unexpected page errors
+PASS  360px and 1280px show the same text content
+INFO  320px (not asserted): page scrollWidth 517 vs 320
+
+33/35 checks passed
+EXIT CODE: 1
