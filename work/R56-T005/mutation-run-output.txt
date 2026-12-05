@@ -1,0 +1,38 @@
+NOTE  mutation 'live-network' applied (test is expected to FAIL)
+PASS  both fresh contexts produce the same DOM state (sha256)
+PASS  both contexts went through the same number of styles
+PASS  demo starts on cyclic
+PASS  starting list class is demo-cyclic
+PASS  starting code sample is the cyclic one
+PASS  picker offers 61 different styles
+PASS  every style sets list class demo-<style>
+PASS  every style gives the expected computed list-style-type
+PASS  every style shows a code sample with list-style
+PASS  list keeps 30 items for every style
+PASS  after reload the demo is back on cyclic
+PASS  after reload list and code match cyclic
+FAIL  [run 1] no request left the machine
+      expected: "[]"
+      actual:   "[\"https://developer.cdn.mozilla.net/media/redesign/img/blueprint-dark.png\",\"https://developer.cdn.mozilla.net/media/redesign/img/blueprint-dark.png\"]"
+FAIL  [run 1] background image came from the local fixture on both loads
+      expected: 2
+      actual:   0
+PASS  [run 1] page used no web fonts
+PASS  [run 1] page read the clock 0 times
+PASS  [run 1] page used Math.random 0 times
+PASS  [run 1] locked browser settings applied
+PASS  [run 1] no unexpected page errors
+FAIL  [run 2] no request left the machine
+      expected: "[]"
+      actual:   "[\"https://developer.cdn.mozilla.net/media/redesign/img/blueprint-dark.png\",\"https://developer.cdn.mozilla.net/media/redesign/img/blueprint-dark.png\"]"
+FAIL  [run 2] background image came from the local fixture on both loads
+      expected: 2
+      actual:   0
+PASS  [run 2] page used no web fonts
+PASS  [run 2] page read the clock 0 times
+PASS  [run 2] page used Math.random 0 times
+PASS  [run 2] locked browser settings applied
+PASS  [run 2] no unexpected page errors
+
+22/26 checks passed
+EXIT CODE: 1

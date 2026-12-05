@@ -1,0 +1,737 @@
+{
+  "task": "R56-T005",
+  "page": "/counter-style-demo/index.html",
+  "mutation": "live-network",
+  "startedAt": "2026-12-04T20:10:46.344Z",
+  "inputs": {
+    "contextOptions": {
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "deviceScaleFactor": 1,
+      "locale": "en-US",
+      "timezoneId": "UTC",
+      "colorScheme": "light",
+      "reducedMotion": "reduce",
+      "serviceWorkers": "block"
+    },
+    "frozenTime": "2026-01-01T00:00:00.000Z",
+    "randomSeed": 56005,
+    "imageUrl": "https://developer.cdn.mozilla.net/media/redesign/img/blueprint-dark.png",
+    "imageFixture": "tests/course/fixtures/r56-t005-blueprint.png"
+  },
+  "tools": {
+    "node": "v22.23.5",
+    "playwright": "1.63.0",
+    "chromium": "158.0.8127.36",
+    "platform": "linux x64"
+  },
+  "runs": [
+    {
+      "hash": "4b392150e36f91884dc76eae5fed6292cf570e607de144cd4bcfe74c25b18b5f",
+      "external": [
+        "https://developer.cdn.mozilla.net/media/redesign/img/blueprint-dark.png",
+        "https://developer.cdn.mozilla.net/media/redesign/img/blueprint-dark.png"
+      ],
+      "imageServedFromFixture": 0,
+      "env": {
+        "webFonts": 0,
+        "dateCalls": 0,
+        "randomCalls": 0,
+        "devicePixelRatio": 1,
+        "language": "en-US",
+        "timeZone": "UTC",
+        "innerWidth": 1280
+      },
+      "errors": []
+    },
+    {
+      "hash": "4b392150e36f91884dc76eae5fed6292cf570e607de144cd4bcfe74c25b18b5f",
+      "external": [
+        "https://developer.cdn.mozilla.net/media/redesign/img/blueprint-dark.png",
+        "https://developer.cdn.mozilla.net/media/redesign/img/blueprint-dark.png"
+      ],
+      "imageServedFromFixture": 0,
+      "env": {
+        "webFonts": 0,
+        "dateCalls": 0,
+        "randomCalls": 0,
+        "devicePixelRatio": 1,
+        "language": "en-US",
+        "timeZone": "UTC",
+        "innerWidth": 1280
+      },
+      "errors": []
+    }
+  ],
+  "stateOfRun1": {
+    "initial": {
+      "picker": "cyclic",
+      "listClass": "demo-cyclic",
+      "listStyleType": "demo-cyclic",
+      "items": 30,
+      "code": "@counter-style blacknwhite {\n  system: cyclic;\n  symbols: ◆ ◇;\n  suffix: \" \";\n}\n\nul {\n  list-style: blacknwhite;\n}"
+    },
+    "styles": [
+      {
+        "value": "cyclic",
+        "picker": "cyclic",
+        "listClass": "demo-cyclic",
+        "listStyleType": "demo-cyclic",
+        "items": 30,
+        "code": "@counter-style blacknwhite {\n  system: cyclic;\n  symbols: ◆ ◇;\n  suffix: \" \";\n}\n\nul {\n  list-style: blacknwhite;\n}"
+      },
+      {
+        "value": "fixed",
+        "picker": "fixed",
+        "listClass": "demo-fixed",
+        "listStyleType": "cs-fixed",
+        "items": 30,
+        "code": "@counter-style circled-digits {\n  system: fixed;\n  symbols: 😀 👻 👽 👾 🤖 🎃 😹 👋 👀 💋;\n  suffix: \" \";\n}\n\nul {\n  list-style: circled-digits;\n}"
+      },
+      {
+        "value": "symbolic",
+        "picker": "symbolic",
+        "listClass": "demo-symbolic",
+        "listStyleType": "cs-symbolic",
+        "items": 30,
+        "code": "@counter-style cs-symbolic {\n  system: symbolic;\n  symbols: '*' ⁑ † ‡;\n  range: 1 15;\n  suffix: \" \";\n}\n\nul {\n  list-style: cs-symbolic;\n}"
+      },
+      {
+        "value": "alphabetic",
+        "picker": "alphabetic",
+        "listClass": "demo-alphabetic",
+        "listStyleType": "cs-alphabetic",
+        "items": 30,
+        "code": "@counter-style cs-alphabetic {\n  system: alphabetic;\n  symbols: A B C D E;\n  suffix: \" \";\n}\n\nul {\n  list-style: cs-alphabetic;\n}"
+      },
+      {
+        "value": "numeric",
+        "picker": "numeric",
+        "listClass": "demo-numeric",
+        "listStyleType": "cs-numeric",
+        "items": 30,
+        "code": "@counter-style cs-numeric {\n  system: numeric;\n  symbols: A B C D E;\n  suffix: \" \";\n}\n\nul {\n  list-style: cs-numeric;\n}"
+      },
+      {
+        "value": "additive",
+        "picker": "additive",
+        "listClass": "demo-additive",
+        "listStyleType": "cs-additive-roman",
+        "items": 30,
+        "code": "@counter-style cs-additive-roman {\n  system: additive;\n  range: 1 100;\n  additive-symbols: 1000 M, 900 CM, 500 D, 400 CD, 100 C, 90 XC, 50 L, 40 XL, 10 X, 9 IX, 5 V, 4 IV, 1 I;\n}\n\nul {\n  list-style: cs-additive-roman;\n}"
+      },
+      {
+        "value": "extends",
+        "picker": "extends",
+        "listClass": "demo-extends",
+        "listStyleType": "cs-extends",
+        "items": 30,
+        "code": "@counter-style cs-extends {\n  system: extends decimal;\n  prefix: '(';\n  suffix: ') ';\n}\n\nul {\n  list-style: cs-extends;\n}"
+      },
+      {
+        "value": "decimal",
+        "picker": "decimal",
+        "listClass": "demo-decimal",
+        "listStyleType": "decimal",
+        "items": 30,
+        "code": "ul {\n  list-style: decimal;\n}"
+      },
+      {
+        "value": "decimal-leading-zero",
+        "picker": "decimal-leading-zero",
+        "listClass": "demo-decimal-leading-zero",
+        "listStyleType": "decimal-leading-zero",
+        "items": 30,
+        "code": "ul {\n  list-style: decimal-leading-zero;\n}"
+      },
+      {
+        "value": "arabic-indic",
+        "picker": "arabic-indic",
+        "listClass": "demo-arabic-indic",
+        "listStyleType": "arabic-indic",
+        "items": 30,
+        "code": "ul {\n  list-style: arabic-indic;\n}"
+      },
+      {
+        "value": "armenian",
+        "picker": "armenian",
+        "listClass": "demo-armenian",
+        "listStyleType": "armenian",
+        "items": 30,
+        "code": "ul {\n  list-style: armenian;\n}"
+      },
+      {
+        "value": "upper-armenian",
+        "picker": "upper-armenian",
+        "listClass": "demo-upper-armenian",
+        "listStyleType": "upper-armenian",
+        "items": 30,
+        "code": "ul {\n  list-style: upper-armenian;\n}"
+      },
+      {
+        "value": "lower-armenian",
+        "picker": "lower-armenian",
+        "listClass": "demo-lower-armenian",
+        "listStyleType": "lower-armenian",
+        "items": 30,
+        "code": "ul {\n  list-style: lower-armenian;\n}"
+      },
+      {
+        "value": "bengali",
+        "picker": "bengali",
+        "listClass": "demo-bengali",
+        "listStyleType": "bengali",
+        "items": 30,
+        "code": "ul {\n  list-style: bengali;\n}"
+      },
+      {
+        "value": "cambodian",
+        "picker": "cambodian",
+        "listClass": "demo-cambodian",
+        "listStyleType": "cambodian",
+        "items": 30,
+        "code": "ul {\n  list-style: cambodian;\n}"
+      },
+      {
+        "value": "khmer",
+        "picker": "khmer",
+        "listClass": "demo-khmer",
+        "listStyleType": "khmer",
+        "items": 30,
+        "code": "ul {\n  list-style: khmer;\n}"
+      },
+      {
+        "value": "cjk-decimal",
+        "picker": "cjk-decimal",
+        "listClass": "demo-cjk-decimal",
+        "listStyleType": "cjk-decimal",
+        "items": 30,
+        "code": "ul {\n  list-style: cjk-decimal;\n}"
+      },
+      {
+        "value": "devanagari",
+        "picker": "devanagari",
+        "listClass": "demo-devanagari",
+        "listStyleType": "devanagari",
+        "items": 30,
+        "code": "ul {\n  list-style: devanagari;\n}"
+      },
+      {
+        "value": "georgian",
+        "picker": "georgian",
+        "listClass": "demo-georgian",
+        "listStyleType": "georgian",
+        "items": 30,
+        "code": "ul {\n  list-style: georgian;\n}"
+      },
+      {
+        "value": "gujarati",
+        "picker": "gujarati",
+        "listClass": "demo-gujarati",
+        "listStyleType": "gujarati",
+        "items": 30,
+        "code": "ul {\n  list-style: gujarati;\n}"
+      },
+      {
+        "value": "gurmukhi",
+        "picker": "gurmukhi",
+        "listClass": "demo-gurmukhi",
+        "listStyleType": "gurmukhi",
+        "items": 30,
+        "code": "ul {\n  list-style: gurmukhi;\n}"
+      },
+      {
+        "value": "hebrew",
+        "picker": "hebrew",
+        "listClass": "demo-hebrew",
+        "listStyleType": "hebrew",
+        "items": 30,
+        "code": "ul {\n  list-style: hebrew;\n}"
+      },
+      {
+        "value": "kannada",
+        "picker": "kannada",
+        "listClass": "demo-kannada",
+        "listStyleType": "kannada",
+        "items": 30,
+        "code": "ul {\n  list-style: kannada;\n}"
+      },
+      {
+        "value": "lao",
+        "picker": "lao",
+        "listClass": "demo-lao",
+        "listStyleType": "lao",
+        "items": 30,
+        "code": "ul {\n  list-style: lao;\n}"
+      },
+      {
+        "value": "malayalam",
+        "picker": "malayalam",
+        "listClass": "demo-malayalam",
+        "listStyleType": "malayalam",
+        "items": 30,
+        "code": "ul {\n  list-style: malayalam;\n}"
+      },
+      {
+        "value": "mongolian",
+        "picker": "mongolian",
+        "listClass": "demo-mongolian",
+        "listStyleType": "mongolian",
+        "items": 30,
+        "code": "ul {\n  list-style: mongolian;\n}"
+      },
+      {
+        "value": "myanmar",
+        "picker": "myanmar",
+        "listClass": "demo-myanmar",
+        "listStyleType": "myanmar",
+        "items": 30,
+        "code": "ul {\n  list-style: myanmar;\n}"
+      },
+      {
+        "value": "oriya",
+        "picker": "oriya",
+        "listClass": "demo-oriya",
+        "listStyleType": "oriya",
+        "items": 30,
+        "code": "ul {\n  list-style: oriya;\n}"
+      },
+      {
+        "value": "persian",
+        "picker": "persian",
+        "listClass": "demo-persian",
+        "listStyleType": "persian",
+        "items": 30,
+        "code": "ul {\n  list-style: persian;\n}"
+      },
+      {
+        "value": "lower-roman",
+        "picker": "lower-roman",
+        "listClass": "demo-lower-roman",
+        "listStyleType": "lower-roman",
+        "items": 30,
+        "code": "ul {\n  list-style: lower-roman;\n}"
+      },
+      {
+        "value": "upper-roman",
+        "picker": "upper-roman",
+        "listClass": "demo-upper-roman",
+        "listStyleType": "upper-roman",
+        "items": 30,
+        "code": "ul {\n  list-style: upper-roman;\n}"
+      },
+      {
+        "value": "telugu",
+        "picker": "telugu",
+        "listClass": "demo-telugu",
+        "listStyleType": "telugu",
+        "items": 30,
+        "code": "ul {\n  list-style: telugu;\n}"
+      },
+      {
+        "value": "thai",
+        "picker": "thai",
+        "listClass": "demo-thai",
+        "listStyleType": "thai",
+        "items": 30,
+        "code": "ul {\n  list-style: thai;\n}"
+      },
+      {
+        "value": "tibetan",
+        "picker": "tibetan",
+        "listClass": "demo-tibetan",
+        "listStyleType": "tibetan",
+        "items": 30,
+        "code": "ul {\n  list-style: tibetan;\n}"
+      },
+      {
+        "value": "lower-alpha",
+        "picker": "lower-alpha",
+        "listClass": "demo-lower-alpha",
+        "listStyleType": "lower-alpha",
+        "items": 30,
+        "code": "ul {\n  list-style: lower-alpha;\n}"
+      },
+      {
+        "value": "upper-alpha",
+        "picker": "upper-alpha",
+        "listClass": "demo-upper-alpha",
+        "listStyleType": "upper-alpha",
+        "items": 30,
+        "code": "ul {\n  list-style: upper-alpha;\n}"
+      },
+      {
+        "value": "lower-latin",
+        "picker": "lower-latin",
+        "listClass": "demo-lower-latin",
+        "listStyleType": "lower-latin",
+        "items": 30,
+        "code": "ul {\n  list-style: lower-latin;\n}"
+      },
+      {
+        "value": "upper-latin",
+        "picker": "upper-latin",
+        "listClass": "demo-upper-latin",
+        "listStyleType": "upper-latin",
+        "items": 30,
+        "code": "ul {\n  list-style: upper-latin;\n}"
+      },
+      {
+        "value": "cjk-earthly-branch",
+        "picker": "cjk-earthly-branch",
+        "listClass": "demo-cjk-earthly-branch",
+        "listStyleType": "cjk-earthly-branch",
+        "items": 30,
+        "code": "ul {\n  list-style: cjk-earthly-branch;\n}"
+      },
+      {
+        "value": "cjk-heavenly-stem",
+        "picker": "cjk-heavenly-stem",
+        "listClass": "demo-cjk-heavenly-stem",
+        "listStyleType": "cjk-heavenly-stem",
+        "items": 30,
+        "code": "ul {\n  list-style: cjk-heavenly-stem;\n}"
+      },
+      {
+        "value": "lower-greek",
+        "picker": "lower-greek",
+        "listClass": "demo-lower-greek",
+        "listStyleType": "lower-greek",
+        "items": 30,
+        "code": "ul {\n  list-style: lower-greek;\n}"
+      },
+      {
+        "value": "hiragana",
+        "picker": "hiragana",
+        "listClass": "demo-hiragana",
+        "listStyleType": "hiragana",
+        "items": 30,
+        "code": "ul {\n  list-style: hiragana;\n}"
+      },
+      {
+        "value": "hiragana-iroha",
+        "picker": "hiragana-iroha",
+        "listClass": "demo-hiragana-iroha",
+        "listStyleType": "hiragana-iroha",
+        "items": 30,
+        "code": "ul {\n  list-style: hiragana-iroha;\n}"
+      },
+      {
+        "value": "katakana",
+        "picker": "katakana",
+        "listClass": "demo-katakana",
+        "listStyleType": "katakana",
+        "items": 30,
+        "code": "ul {\n  list-style: katakana;\n}"
+      },
+      {
+        "value": "katakana-iroha",
+        "picker": "katakana-iroha",
+        "listClass": "demo-katakana-iroha",
+        "listStyleType": "katakana-iroha",
+        "items": 30,
+        "code": "ul {\n  list-style: katakana-iroha;\n}"
+      },
+      {
+        "value": "disc",
+        "picker": "disc",
+        "listClass": "demo-disc",
+        "listStyleType": "disc",
+        "items": 30,
+        "code": "ul {\n  list-style: disc;\n}"
+      },
+      {
+        "value": "circle",
+        "picker": "circle",
+        "listClass": "demo-circle",
+        "listStyleType": "circle",
+        "items": 30,
+        "code": "ul {\n  list-style: circle;\n}"
+      },
+      {
+        "value": "square",
+        "picker": "square",
+        "listClass": "demo-square",
+        "listStyleType": "square",
+        "items": 30,
+        "code": "ul {\n  list-style: square;\n}"
+      },
+      {
+        "value": "disclosure-open",
+        "picker": "disclosure-open",
+        "listClass": "demo-disclosure-open",
+        "listStyleType": "disclosure-open",
+        "items": 30,
+        "code": "ul {\n  list-style: disclosure-open;\n}"
+      },
+      {
+        "value": "disclosure-closed",
+        "picker": "disclosure-closed",
+        "listClass": "demo-disclosure-closed",
+        "listStyleType": "disclosure-closed",
+        "items": 30,
+        "code": "ul {\n  list-style: disclosure-closed;\n}"
+      },
+      {
+        "value": "japanese-informal",
+        "picker": "japanese-informal",
+        "listClass": "demo-japanese-informal",
+        "listStyleType": "japanese-informal",
+        "items": 30,
+        "code": "ul {\n  list-style: japanese-informal;\n}"
+      },
+      {
+        "value": "japanese-formal",
+        "picker": "japanese-formal",
+        "listClass": "demo-japanese-formal",
+        "listStyleType": "japanese-formal",
+        "items": 30,
+        "code": "ul {\n  list-style: japanese-formal;\n}"
+      },
+      {
+        "value": "korean-hangul-formal",
+        "picker": "korean-hangul-formal",
+        "listClass": "demo-korean-hangul-formal",
+        "listStyleType": "korean-hangul-formal",
+        "items": 30,
+        "code": "ul {\n  list-style: korean-hangul-formal;\n}"
+      },
+      {
+        "value": "korean-hanja-informal",
+        "picker": "korean-hanja-informal",
+        "listClass": "demo-korean-hanja-informal",
+        "listStyleType": "korean-hanja-informal",
+        "items": 30,
+        "code": "ul {\n  list-style: korean-hanja-informal;\n}"
+      },
+      {
+        "value": "korean-hanja-formal",
+        "picker": "korean-hanja-formal",
+        "listClass": "demo-korean-hanja-formal",
+        "listStyleType": "korean-hanja-formal",
+        "items": 30,
+        "code": "ul {\n  list-style: korean-hanja-formal;\n}"
+      },
+      {
+        "value": "simp-chinese-informal",
+        "picker": "simp-chinese-informal",
+        "listClass": "demo-simp-chinese-informal",
+        "listStyleType": "simp-chinese-informal",
+        "items": 30,
+        "code": "ul {\n  list-style: simp-chinese-informal;\n}"
+      },
+      {
+        "value": "simp-chinese-formal",
+        "picker": "simp-chinese-formal",
+        "listClass": "demo-simp-chinese-formal",
+        "listStyleType": "simp-chinese-formal",
+        "items": 30,
+        "code": "ul {\n  list-style: simp-chinese-formal;\n}"
+      },
+      {
+        "value": "trad-chinese-informal",
+        "picker": "trad-chinese-informal",
+        "listClass": "demo-trad-chinese-informal",
+        "listStyleType": "trad-chinese-informal",
+        "items": 30,
+        "code": "ul {\n  list-style: trad-chinese-informal;\n}"
+      },
+      {
+        "value": "trad-chinese-formal",
+        "picker": "trad-chinese-formal",
+        "listClass": "demo-trad-chinese-formal",
+        "listStyleType": "trad-chinese-formal",
+        "items": 30,
+        "code": "ul {\n  list-style: trad-chinese-formal;\n}"
+      },
+      {
+        "value": "cjk-ideographic",
+        "picker": "cjk-ideographic",
+        "listClass": "demo-cjk-ideographic",
+        "listStyleType": "cjk-ideographic",
+        "items": 30,
+        "code": "ul {\n  list-style: cjk-ideographic;\n}"
+      },
+      {
+        "value": "ethiopic-numeric",
+        "picker": "ethiopic-numeric",
+        "listClass": "demo-ethiopic-numeric",
+        "listStyleType": "ethiopic-numeric",
+        "items": 30,
+        "code": "ul {\n  list-style: ethiopic-numeric;\n}"
+      }
+    ],
+    "afterReload": {
+      "picker": "cyclic",
+      "listClass": "demo-cyclic",
+      "listStyleType": "demo-cyclic",
+      "items": 30,
+      "code": "@counter-style blacknwhite {\n  system: cyclic;\n  symbols: ◆ ◇;\n  suffix: \" \";\n}\n\nul {\n  list-style: blacknwhite;\n}"
+    }
+  },
+  "summary": {
+    "total": 26,
+    "passed": 22,
+    "failed": 4
+  },
+  "checks": [
+    {
+      "name": "both fresh contexts produce the same DOM state (sha256)",
+      "expected": "4b392150e36f91884dc76eae5fed6292cf570e607de144cd4bcfe74c25b18b5f",
+      "actual": "4b392150e36f91884dc76eae5fed6292cf570e607de144cd4bcfe74c25b18b5f",
+      "pass": true
+    },
+    {
+      "name": "both contexts went through the same number of styles",
+      "expected": 61,
+      "actual": 61,
+      "pass": true
+    },
+    {
+      "name": "demo starts on cyclic",
+      "expected": "cyclic",
+      "actual": "cyclic",
+      "pass": true
+    },
+    {
+      "name": "starting list class is demo-cyclic",
+      "expected": "demo-cyclic",
+      "actual": "demo-cyclic",
+      "pass": true
+    },
+    {
+      "name": "starting code sample is the cyclic one",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "picker offers 61 different styles",
+      "expected": 61,
+      "actual": 61,
+      "pass": true
+    },
+    {
+      "name": "every style sets list class demo-<style>",
+      "expected": "[]",
+      "actual": "[]",
+      "pass": true
+    },
+    {
+      "name": "every style gives the expected computed list-style-type",
+      "expected": "[]",
+      "actual": "[]",
+      "pass": true
+    },
+    {
+      "name": "every style shows a code sample with list-style",
+      "expected": "[]",
+      "actual": "[]",
+      "pass": true
+    },
+    {
+      "name": "list keeps 30 items for every style",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "after reload the demo is back on cyclic",
+      "expected": "cyclic",
+      "actual": "cyclic",
+      "pass": true
+    },
+    {
+      "name": "after reload list and code match cyclic",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "[run 1] no request left the machine",
+      "expected": "[]",
+      "actual": "[\"https://developer.cdn.mozilla.net/media/redesign/img/blueprint-dark.png\",\"https://developer.cdn.mozilla.net/media/redesign/img/blueprint-dark.png\"]",
+      "pass": false
+    },
+    {
+      "name": "[run 1] background image came from the local fixture on both loads",
+      "expected": 2,
+      "actual": 0,
+      "pass": false
+    },
+    {
+      "name": "[run 1] page used no web fonts",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "[run 1] page read the clock 0 times",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "[run 1] page used Math.random 0 times",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "[run 1] locked browser settings applied",
+      "expected": "1|en-US|UTC|1280",
+      "actual": "1|en-US|UTC|1280",
+      "pass": true
+    },
+    {
+      "name": "[run 1] no unexpected page errors",
+      "expected": "[]",
+      "actual": "[]",
+      "pass": true
+    },
+    {
+      "name": "[run 2] no request left the machine",
+      "expected": "[]",
+      "actual": "[\"https://developer.cdn.mozilla.net/media/redesign/img/blueprint-dark.png\",\"https://developer.cdn.mozilla.net/media/redesign/img/blueprint-dark.png\"]",
+      "pass": false
+    },
+    {
+      "name": "[run 2] background image came from the local fixture on both loads",
+      "expected": 2,
+      "actual": 0,
+      "pass": false
+    },
+    {
+      "name": "[run 2] page used no web fonts",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "[run 2] page read the clock 0 times",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "[run 2] page used Math.random 0 times",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "[run 2] locked browser settings applied",
+      "expected": "1|en-US|UTC|1280",
+      "actual": "1|en-US|UTC|1280",
+      "pass": true
+    },
+    {
+      "name": "[run 2] no unexpected page errors",
+      "expected": "[]",
+      "actual": "[]",
+      "pass": true
+    }
+  ]
+}
