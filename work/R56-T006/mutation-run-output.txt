@@ -1,0 +1,31 @@
+NOTE  mutation 'no-center' applied (test is expected to FAIL)
+PASS  [supported] browser supports display: flex
+PASS  [supported] .box uses flexbox
+FAIL  [supported] align-items and justify-content are center
+      expected: "center|center"
+      actual:   "flow-start|center"
+PASS  [supported] child box is 104x104 (100px + 2px border)
+PASS  [supported] child box is centred horizontally (|dx| <= 1px)
+FAIL  [supported] child box is centred vertically (|dy| <= 1px)
+      expected: true
+      actual:   false
+PASS  [supported] no fallback text is shown
+PASS  [supported] editing to justify-content: flex-end moves the child to the right edge
+FAIL  [supported] Reset centres the child again
+      expected: true
+      actual:   false
+PASS  [supported] no unexpected page errors
+PASS  [unsupported] stub removed every display: flex from the page
+PASS  [unsupported] .box falls back to normal block layout
+PASS  [unsupported] child box sits at the top-left instead of the centre
+PASS  [unsupported] fallback text exists in the page
+PASS  [unsupported] fallback text is visible
+PASS  [unsupported] fallback text names flexbox
+PASS  [unsupported] fallback text says the box cannot be centred
+PASS  [unsupported] fallback text is marked role="note"
+PASS  [unsupported] fallback text sits above the example box
+PASS  [unsupported] Reset still works and the fallback text stays
+PASS  [unsupported] no unexpected page errors
+
+18/21 checks passed
+EXIT CODE: 1
