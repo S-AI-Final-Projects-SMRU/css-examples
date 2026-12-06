@@ -70,6 +70,25 @@
         border-radius: 5px;
         background-color: rgb(96 139 168 / 0.2);
       }
+
+      .flex-fallback {
+        display: none;
+        width: 90%;
+        max-width: 700px;
+        margin: 0 0 10px;
+        padding: 10px;
+        border-left: 6px solid #b04a3b;
+        background-color: #fbf1ef;
+        color: #4d4e53;
+      }
+
+      /* Browsers without flexbox drop "display: flex", so the box below
+         cannot be centred. Say so instead of showing an unexplained layout. */
+      @supports not (display: flex) {
+        .flex-fallback {
+          display: block;
+        }
+      }
     </style>
     <style class="editable">
       .box {
@@ -81,6 +100,11 @@
   </head>
 
   <body>
+    <p class="flex-fallback" role="note">
+      Your browser does not support flexbox, so the box below cannot be centred
+      with <code>align-items</code> and <code>justify-content</code>. It is shown
+      in its normal position instead.
+    </p>
     <section>
       <div class="box">
         <div></div>

@@ -1,0 +1,261 @@
+{
+  "task": "R56-T006",
+  "page": "/flexbox/alignment/intro.html",
+  "label": "baseline",
+  "mutation": null,
+  "startedAt": "2026-12-06T08:22:27.783Z",
+  "inputs": {
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "featureUnderTest": "display: flex (align-items / justify-content centring)",
+    "unsupportedStub": "every 'display: flex' in the served HTML replaced with 'display: -r56-unsupported-flex'",
+    "edit": "justify-content: center -> justify-content: flex-end"
+  },
+  "tools": {
+    "node": "v22.23.5",
+    "playwright": "1.63.0",
+    "chromium": "158.0.8127.36",
+    "platform": "linux x64"
+  },
+  "paths": {
+    "supported": {
+      "initial": {
+        "display": "flex",
+        "alignItems": "center",
+        "justifyContent": "center",
+        "dx": 0,
+        "dy": 0,
+        "childLeftGap": 198,
+        "childTopGap": 98,
+        "childRightGap": 198,
+        "childSize": [
+          104,
+          104
+        ],
+        "noteExists": false,
+        "noteVisible": false,
+        "noteText": "",
+        "noteRole": null,
+        "noteAboveBox": false,
+        "flexSupportedInJs": true
+      },
+      "afterEdit": {
+        "display": "flex",
+        "alignItems": "center",
+        "justifyContent": "flow-end",
+        "dx": 198,
+        "dy": 0,
+        "childLeftGap": 396,
+        "childTopGap": 98,
+        "childRightGap": 0,
+        "childSize": [
+          104,
+          104
+        ],
+        "noteExists": false,
+        "noteVisible": false,
+        "noteText": "",
+        "noteRole": null,
+        "noteAboveBox": false,
+        "flexSupportedInJs": true
+      },
+      "afterReset": {
+        "display": "flex",
+        "alignItems": "center",
+        "justifyContent": "center",
+        "dx": 0,
+        "dy": 0,
+        "childLeftGap": 198,
+        "childTopGap": 98,
+        "childRightGap": 198,
+        "childSize": [
+          104,
+          104
+        ],
+        "noteExists": false,
+        "noteVisible": false,
+        "noteText": "",
+        "noteRole": null,
+        "noteAboveBox": false,
+        "flexSupportedInJs": true
+      }
+    },
+    "unsupported": {
+      "initial": {
+        "display": "block",
+        "alignItems": "center",
+        "justifyContent": "center",
+        "dx": -198,
+        "dy": -98,
+        "childLeftGap": 0,
+        "childTopGap": 0,
+        "childRightGap": 396,
+        "childSize": [
+          104,
+          104
+        ],
+        "noteExists": false,
+        "noteVisible": false,
+        "noteText": "",
+        "noteRole": null,
+        "noteAboveBox": false,
+        "flexSupportedInJs": true
+      },
+      "afterReset": {
+        "display": "block",
+        "alignItems": "center",
+        "justifyContent": "center",
+        "dx": -198,
+        "dy": -98,
+        "childLeftGap": 0,
+        "childTopGap": 0,
+        "childRightGap": 396,
+        "childSize": [
+          104,
+          104
+        ],
+        "noteExists": false,
+        "noteVisible": false,
+        "noteText": "",
+        "noteRole": null,
+        "noteAboveBox": false,
+        "flexSupportedInJs": true
+      }
+    }
+  },
+  "summary": {
+    "total": 21,
+    "passed": 14,
+    "failed": 7
+  },
+  "checks": [
+    {
+      "name": "[supported] browser supports display: flex",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "[supported] .box uses flexbox",
+      "expected": "flex",
+      "actual": "flex",
+      "pass": true
+    },
+    {
+      "name": "[supported] align-items and justify-content are center",
+      "expected": "center|center",
+      "actual": "center|center",
+      "pass": true
+    },
+    {
+      "name": "[supported] child box is 104x104 (100px + 2px border)",
+      "expected": "104x104",
+      "actual": "104x104",
+      "pass": true
+    },
+    {
+      "name": "[supported] child box is centred horizontally (|dx| <= 1px)",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "[supported] child box is centred vertically (|dy| <= 1px)",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "[supported] no fallback text is shown",
+      "expected": false,
+      "actual": false,
+      "pass": true
+    },
+    {
+      "name": "[supported] editing to justify-content: flex-end moves the child to the right edge",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "name": "[supported] Reset centres the child again",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "[supported] no unexpected page errors",
+      "expected": "[]",
+      "actual": "[]",
+      "pass": true
+    },
+    {
+      "name": "[unsupported] stub removed every display: flex from the page",
+      "expected": false,
+      "actual": false,
+      "pass": true
+    },
+    {
+      "name": "[unsupported] .box falls back to normal block layout",
+      "expected": "block",
+      "actual": "block",
+      "pass": true
+    },
+    {
+      "name": "[unsupported] child box sits at the top-left instead of the centre",
+      "expected": "0|0",
+      "actual": "0|0",
+      "pass": true
+    },
+    {
+      "name": "[unsupported] fallback text exists in the page",
+      "expected": true,
+      "actual": false,
+      "pass": false
+    },
+    {
+      "name": "[unsupported] fallback text is visible",
+      "expected": true,
+      "actual": false,
+      "pass": false
+    },
+    {
+      "name": "[unsupported] fallback text names flexbox",
+      "expected": true,
+      "actual": false,
+      "pass": false
+    },
+    {
+      "name": "[unsupported] fallback text says the box cannot be centred",
+      "expected": true,
+      "actual": false,
+      "pass": false
+    },
+    {
+      "name": "[unsupported] fallback text is marked role=\"note\"",
+      "expected": "note",
+      "actual": null,
+      "pass": false
+    },
+    {
+      "name": "[unsupported] fallback text sits above the example box",
+      "expected": true,
+      "actual": false,
+      "pass": false
+    },
+    {
+      "name": "[unsupported] Reset still works and the fallback text stays",
+      "expected": true,
+      "actual": false,
+      "pass": false
+    },
+    {
+      "name": "[unsupported] no unexpected page errors",
+      "expected": "[]",
+      "actual": "[]",
+      "pass": true
+    }
+  ]
+}
